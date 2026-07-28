@@ -1,0 +1,19 @@
+[project]
+name = "getmodels"
+version = "0.1.0"
+description = "A Typer-based CLI project scaffolded with Poetry."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "typer[all]>=0.12,<1.0",
+]
+
+[project.scripts]
+getmodels = "getmodels.main:app"
+
+[tool.poetry]
+packages = [{ include = "getmodels", from = "src" }]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
